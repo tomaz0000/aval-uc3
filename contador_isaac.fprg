@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="contador_isaac"/>
+        <attribute name="authors" value="BAR001"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-05 10:38:24 "/>
+        <attribute name="created" value="QkFSMDAxO0RFU0tUT1AtSFEwQTQyVjsyMDI1LTA5LTA1OyIxMDoxMjowNiAiOzI1ODM="/>
+        <attribute name="edited" value="QkFSMDAxO0RFU0tUT1AtSFEwQTQyVjsyMDI1LTA5LTA1OyIxMDozODoyNCAiOzE7MjY5OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, contador, resultado" type="Integer" array="False" size=""/>
+            <declare name="opcao" type="String" array="False" size=""/>
+            <output expression="&quot;digite um numero&quot;" newline="True"/>
+            <input variable="n"/>
+            <output expression="&quot;Escolha a opera&#231;&#227;o  +  -&quot;" newline="True"/>
+            <input variable="opcao"/>
+            <for variable="contador" start="1" end="10" direction="inc" step="1">
+                <if expression="opcao=&quot;+&quot;">
+                    <then>
+                        <assign variable="resultado" expression="n + contador"/>
+                        <output expression="n &amp;&quot; + &quot; &amp; contador&amp; &quot; = &quot;&amp; resultado" newline="True"/>
+                    </then>
+                    <else>
+                        <assign variable="resultado" expression="n - contador"/>
+                        <output expression="n &amp;&quot; - &quot; &amp; contador&amp; &quot; = &quot;&amp; resultado" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

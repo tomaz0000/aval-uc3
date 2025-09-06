@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="impostosalarioliquido_isaac"/>
+        <attribute name="authors" value="BAR001"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-04 10:47:16 "/>
+        <attribute name="created" value="QkFSMDAxO0RFU0tUT1AtSFEwQTQyVjsyMDI1LTA5LTA0OyIwOTo0NToyNyAiOzI1OTk="/>
+        <attribute name="edited" value="QkFSMDAxO0RFU0tUT1AtSFEwQTQyVjsyMDI1LTA5LTA0OyIxMDo0NzoxNiAiOzE7MjY5OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorhora, horapormes, salarioBruto, imposto, salarioLiquido" type="Real" array="False" size=""/>
+            <output expression="&quot;quanto voce ganha por hora&quot;" newline="True"/>
+            <input variable="valorhora"/>
+            <output expression="&quot;quantas horas voce trablha por mes&quot;" newline="True"/>
+            <input variable="horapormes"/>
+            <assign variable="salarioBruto" expression="(valorhora * horapormes)"/>
+            <if expression="salarioBruto &lt;2000">
+                <then>
+                    <assign variable="imposto" expression="0"/>
+                    <output expression="&quot;&quot;&amp; salarioBruto" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="imposto" expression="salarioBruto*0.05 /2"/>
+                    <assign variable="salarioLiquido" expression="salarioBruto - imposto"/>
+                    <output expression="&quot;&quot;&amp;salarioLiquido" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
